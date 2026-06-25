@@ -11,8 +11,8 @@ Dart/Flutter の不変データクラスと JSON シリアライズを生成す�
 ### インポート
 | プレフィックス | 説明 |
 |--------|-------------|
-| `frzim`| `frz`で追加されるスニペットのimportとpart |
-| `frjim`| `frj`で追加されるスニペットのimportとpart |
+| `frzp`| `frz`で追加されるスニペットのpart |
+| `frjp`| `frj`で追加されるスニペットのpart |
 
 ### フィールド
 | プレフィックス | 説明 |
@@ -54,17 +54,13 @@ sealed class User with _$User {
 }
 ```
 
-### `frzim` - import and part directive
+### `frzp` - part directive
 ```dart
-import 'package:freezed_annotation/freezed_annotation.dart';
-
 part 'user.freezed.dart';
 ```
 
-### `frjim` - import and part directives
+### `frjp` - part directives
 ```dart
-import 'package:freezed_annotation/freezed_annotation.dart';
-
 part 'user.freezed.dart';
 part 'user.g.dart';
 ```

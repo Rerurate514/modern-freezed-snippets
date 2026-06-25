@@ -11,8 +11,8 @@ Snippets for the [Freezed](https://pub.dev/packages/freezed) package — the cod
 ### imports
 | Prefix | Description |
 |--------|-------------|
-| `frzim`| add `frz` import and part directive |
-| `frjim`| add `frj` import and part directives |
+| `frzp`| add `frz` part directive |
+| `frjp`| add `frj` part directives |
 
 ### Fields
 | Prefix  | Description |
@@ -45,17 +45,13 @@ sealed class User with _$User {
 }
 ```
 
-### `frzim` - import and part directive
+### `frzp` - part directive
 ```dart
-import 'package:freezed_annotation/freezed_annotation.dart';
-
 part 'user.freezed.dart';
 ```
 
-### `frjim` - import and part directives
+### `frjp` - part directives
 ```dart
-import 'package:freezed_annotation/freezed_annotation.dart';
-
 part 'user.freezed.dart';
 part 'user.g.dart';
 ```

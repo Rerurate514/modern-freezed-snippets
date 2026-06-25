@@ -29,21 +29,14 @@
     ]
   },
   "Freezed Import": {
-    "prefix": "frzim",
-    "description": "Freezed import and part directives",
-    "body": [
-      "import 'package:freezed_annotation/freezed_annotation.dart';",
-      "",
-      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
-      "$0"
-    ]
+    "prefix": "frzp",
+    "description": "Freezed part directives",
+    "body": ["part '${1:${TM_FILENAME_BASE}}.freezed.dart';", "$0"]
   },
   "Freezed Import with JSON": {
-    "prefix": "frjim",
-    "description": "Freezed import and part directives with json",
+    "prefix": "frjp",
+    "description": "Freezed part directives with json",
     "body": [
-      "import 'package:freezed_annotation/freezed_annotation.dart';",
-      "",
       "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
       "part '${1:${TM_FILENAME_BASE}}.g.dart';",
       "$0"
