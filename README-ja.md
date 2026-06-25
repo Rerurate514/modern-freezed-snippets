@@ -8,6 +8,12 @@ Dart/Flutter の不変データクラスと JSON シリアライズを生成す�
 | `frz`  | Freezed sealed クラス（copyWith / == / toString） |
 | `frj`  | Freezed sealed クラス（fromJson / toJson 付き） |
 
+### インポート
+| プレフィックス | 説明 |
+|--------|-------------|
+| `frzim`| `frz`で追加されるスニペットのimportとpart |
+| `frjim`| `frj`で追加されるスニペットのimportとpart |
+
 ### フィールド
 | プレフィックス | 説明 |
 |----------------|------|
@@ -46,6 +52,21 @@ sealed class User with _$User {
 
   factory User.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
 }
+```
+
+### `frzim` - import and part directive
+```dart
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'user.freezed.dart';
+```
+
+### `frjim` - import and part directives
+```dart
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'user.freezed.dart';
+part 'user.g.dart';
 ```
 
 ### `freq` — required フィールド

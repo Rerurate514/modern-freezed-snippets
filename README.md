@@ -8,6 +8,12 @@ Snippets for the [Freezed](https://pub.dev/packages/freezed) package — the cod
 | `frz`  | Freezed sealed class (copyWith / == / toString) |
 | `frj`  | Freezed sealed class with `fromJson` / `toJson` |
 
+### imports
+| Prefix | Description |
+|--------|-------------|
+| `frzim`| add `frz` import and part directive |
+| `frjim`| add `frj` import and part directives |
+
 ### Fields
 | Prefix  | Description |
 |---------|-------------|
@@ -19,10 +25,6 @@ Snippets for the [Freezed](https://pub.dev/packages/freezed) package — the cod
 ## Usage
 ### `frz` — Freezed sealed class
 ```dart
-import 'package:freezed_annotation/freezed_annotation.dart';
-
-part 'user.freezed.dart';
-
 @freezed
 sealed class User with _$User {
   const factory User({
@@ -33,11 +35,6 @@ sealed class User with _$User {
 
 ### `frj` — Freezed sealed class with JSON
 ```dart
-import 'package:freezed_annotation/freezed_annotation.dart';
-
-part 'user.freezed.dart';
-part 'user.g.dart';
-
 @freezed
 sealed class User with _$User {
   const factory User({
@@ -46,6 +43,21 @@ sealed class User with _$User {
 
   factory User.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
 }
+```
+
+### `frzim` - import and part directive
+```dart
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'user.freezed.dart';
+```
+
+### `frjim` - import and part directives
+```dart
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'user.freezed.dart';
+part 'user.g.dart';
 ```
 
 ### `freq` — Required field
