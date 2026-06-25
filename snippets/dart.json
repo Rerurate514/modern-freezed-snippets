@@ -3,10 +3,6 @@
     "prefix": "frz",
     "description": "Freezed data class with copyWith / ==  / toString",
     "body": [
-      "import 'package:freezed_annotation/freezed_annotation.dart';",
-      "",
-      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
-      "",
       "@freezed",
       "sealed class ${2:MyModel} with _\\$${2:MyModel} {",
       "  const factory ${2:MyModel}({",
@@ -20,11 +16,6 @@
     "prefix": "frj",
     "description": "Freezed data class with fromJson / toJson",
     "body": [
-      "import 'package:freezed_annotation/freezed_annotation.dart';",
-      "",
-      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
-      "part '${1:${TM_FILENAME_BASE}}.g.dart';",
-      "",
       "@freezed",
       "sealed class ${2:MyModel} with _\\$${2:MyModel} {",
       "  const factory ${2:MyModel}({",
@@ -35,6 +26,27 @@
       "  factory ${2:MyModel}.fromJson(Map<String, dynamic> json) =>",
       "      _\\$${2:MyModel}FromJson(json);",
       "}"
+    ]
+  },
+  "Freezed Import": {
+    "prefix": "frzim",
+    "description": "Freezed import and part directives",
+    "body": [
+      "import 'package:freezed_annotation/freezed_annotation.dart';",
+      "",
+      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
+      "$0"
+    ]
+  },
+  "Freezed Import with JSON": {
+    "prefix": "frjim",
+    "description": "Freezed import and part directives with json",
+    "body": [
+      "import 'package:freezed_annotation/freezed_annotation.dart';",
+      "",
+      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
+      "part '${1:${TM_FILENAME_BASE}}.g.dart';",
+      "$0"
     ]
   },
   "Freezed Required Field": {
