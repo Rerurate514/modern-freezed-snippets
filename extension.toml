@@ -4,5 +4,5 @@ version = "0.1.0"
 schema_version = 1
 authors = ["Rerurate_514"]
 description = "we need sealed keyword"
-repository = "https://github.com/Rerurate514"
+repository = "https://github.com/Rerurate514/modern-freezed-snippets"
 snippets = "./snippets/dart.json"
