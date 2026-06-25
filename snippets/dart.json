@@ -1,0 +1,62 @@
+{
+  "Freezed Data Class": {
+    "prefix": "frz",
+    "description": "Freezed data class with copyWith / ==  / toString",
+    "body": [
+      "import 'package:freezed_annotation/freezed_annotation.dart';",
+      "",
+      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
+      "",
+      "@freezed",
+      "sealed class ${2:MyModel} with _\\$${2:MyModel} {",
+      "  const factory ${2:MyModel}({",
+      "    required ${3:String} ${4:id},",
+      "    $0",
+      "  }) = _${2:MyModel};",
+      "}"
+    ]
+  },
+  "Freezed Data Class with JSON": {
+    "prefix": "frj",
+    "description": "Freezed data class with fromJson / toJson",
+    "body": [
+      "import 'package:freezed_annotation/freezed_annotation.dart';",
+      "",
+      "part '${1:${TM_FILENAME_BASE}}.freezed.dart';",
+      "part '${1:${TM_FILENAME_BASE}}.g.dart';",
+      "",
+      "@freezed",
+      "sealed class ${2:MyModel} with _\\$${2:MyModel} {",
+      "  const factory ${2:MyModel}({",
+      "    required ${3:String} ${4:id},",
+      "    $0",
+      "  }) = _${2:MyModel};",
+      "",
+      "  factory ${2:MyModel}.fromJson(Map<String, dynamic> json) =>",
+      "      _\\$${2:MyModel}FromJson(json);",
+      "}"
+    ]
+  },
+  "Freezed Required Field": {
+    "prefix": "freq",
+    "description": "required field inside a Freezed factory",
+    "body": ["required ${1:String} ${2:fieldName},"]
+  },
+  "Freezed Optional Field": {
+    "prefix": "fopt",
+    "description": "optional (nullable) field inside a Freezed factory",
+    "body": ["${1:String}? ${2:fieldName},"]
+  },
+  "Freezed Field with Default": {
+    "prefix": "fdef",
+    "description": "field with @Default inside a Freezed factory",
+    "body": ["@Default(${1:value}) ${2:String} ${3:fieldName},"]
+  },
+  "JsonKey": {
+    "prefix": "jkey",
+    "description": "@JsonKey annotation with name",
+    "body": [
+      "@JsonKey(name: '${1:json_key}') required ${2:String} ${3:fieldName},"
+    ]
+  }
+}
